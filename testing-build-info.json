@@ -1,6 +1,10 @@
 {
-  "version": "",
-  "source_sha": "",
-  "built_at": "",
-  "run_id": ""
+  "version": "1.15.0-alpha.15-Erics",
+  "source_sha": "ebb2be961f5e70e931389c0d91162442d9fc4c7a",
+  "built_at": "2026-11-28T15:45:36Z",
+  "run_id": "46160063740",
+  "core_base_version": "1.15.0-alpha.15-Erics",
+  "core_version": "1.15.0-alpha.15-Erics-ebb2be961",
+  "source_repository": "ericsyj/sing-box",
+  "source_ref": "dev-next-pro"
 }
